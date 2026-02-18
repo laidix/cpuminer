@@ -1,6 +1,6 @@
 import CPUFolder.*;
 
-Intel[] intels = {new Intel(16, 2, 3200000, "Example CPU", "12345HX")};
+Intel[] intels = {};
 AMD[] amds = {};
 Dec[] decs = {};
 Apple[] apples = {};
